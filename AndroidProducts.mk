@@ -14,3 +14,7 @@
 #
 
 PRODUCT_MAKEFILES := $(LOCAL_DIR)/fp2_sibon.mk
+
+COMMON_LUNCH_CHOICES := \
+	fp2_sibon-userdebug \
+	fp2_sibon-user
