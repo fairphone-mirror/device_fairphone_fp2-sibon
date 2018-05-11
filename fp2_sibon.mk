@@ -16,4 +16,5 @@
 $(call inherit-product, device/fairphone/fp2-sibon/device.mk)
 
 PRODUCT_NAME := fp2_sibon
-PRODUCT_MODEL := Fairphone FP2 (Sibon)
+PRODUCT_FLAVOR := sibon
+PRODUCT_MODEL := Fairphone Sibon
