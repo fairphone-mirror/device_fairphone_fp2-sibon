@@ -17,3 +17,8 @@ $(warning Pulling in SIBON)
 
 $(call inherit-product-if-exists, vendor/fairphone/fp2-sibon/device-vendor.mk)
 $(call inherit-product, device/fairphone/fp2-oss/device.mk)
+
+# Enable USB authorization in userdebug builds
+ifeq ($(TARGET_BUILD_VARIANT), userdebug)
+        PRODUCT_PROPERTY_OVERRIDES += ro.adb.secure=1
+endif
