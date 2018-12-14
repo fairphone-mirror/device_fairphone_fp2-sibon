@@ -22,6 +22,3 @@ $(call inherit-product, device/fairphone/fp2-oss/device.mk)
 ifeq ($(TARGET_BUILD_VARIANT), userdebug)
         PRODUCT_PROPERTY_OVERRIDES += ro.adb.secure=1
 endif
-
-# Include fstab with entry for /system in Sibon
-PRODUCT_PACKAGES += twrp-sibon.fstab
