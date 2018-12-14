@@ -22,3 +22,5 @@ $(call inherit-product, device/fairphone/fp2-oss/device.mk)
 ifeq ($(TARGET_BUILD_VARIANT), userdebug)
         PRODUCT_PROPERTY_OVERRIDES += ro.adb.secure=1
 endif
+
+PRODUCT_COPY_FILES += device/fairphone/fp2-sibon/twrp.fstab:recovery/root/etc/twrp.fstab
