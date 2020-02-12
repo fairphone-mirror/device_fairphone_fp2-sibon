@@ -1,4 +1,4 @@
-# Copyright 2018 Fairphone B.V.
+# Copyright 2018-2020 Fairphone B.V.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -18,4 +18,3 @@ $(call inherit-product, device/fairphone/fp2-sibon/device.mk)
 PRODUCT_NAME := fp2_sibon
 PRODUCT_FLAVOR := sibon
 PRODUCT_MODEL := Fairphone Sibon
-

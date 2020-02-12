@@ -1,4 +1,4 @@
-# Copyright 2018 Fairphone B.V.
+# Copyright 2018-2020 Fairphone B.V.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -12,6 +12,13 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 #
+
+$(warning Pulling in SIBON)
+
 $(call inherit-product-if-exists, vendor/fairphone/fp2-sibon/device-vendor.mk)
 $(call inherit-product, device/fairphone/fp2-common/device.mk)
 
+# Enable USB authorization in userdebug builds
+ifeq ($(TARGET_BUILD_VARIANT), userdebug)
+        PRODUCT_PROPERTY_OVERRIDES += ro.adb.secure=1
+endif
