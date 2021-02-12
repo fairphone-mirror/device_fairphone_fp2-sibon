@@ -22,3 +22,19 @@ $(call inherit-product, device/fairphone/fp2-common/device.mk)
 ifeq ($(TARGET_BUILD_VARIANT), userdebug)
         PRODUCT_PROPERTY_OVERRIDES += ro.adb.secure=1
 endif
+
+# Build and configure alternative su binary
+# Allows for superuser access for apps on userdebug
+FP2_USE_APPOPS_SU = true
+
+ifeq ($(FP2_USE_APPOPS_SU), true)
+
+# Configure level of superuser access
+# 0 = disabled
+# 1 = Apps only
+# 2 = ADB only
+# 3 = Apps and ADB
+PRODUCT_PROPERTY_OVERRIDES += \
+	persist.sys.root_access=0
+
+endif
