@@ -20,7 +20,7 @@ $(call inherit-product, device/fairphone/fp2-common/device.mk)
 
 # Enable USB authorization in userdebug builds
 ifeq ($(TARGET_BUILD_VARIANT), userdebug)
-        PRODUCT_PROPERTY_OVERRIDES += ro.adb.secure=1
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += ro.adb.secure=1
 endif
 
 # Build and configure alternative su binary
